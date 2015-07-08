@@ -3,7 +3,7 @@
 ### Généralités
 Le Git du projet edirTIC31_main_courante possède une structure pour le moment assez simple : 
 - une seule branche, _master_ (ajout d'autres branches de développement prévu prochainement)
-- un sous-répertoire de travail ([**_pictures_**](https://github.com/edirTIC31/edirTIC31_main_courante/tree/master/pictures))
+- un sous-répertoire de travail ([**__pictures__**](https://github.com/edirTIC31/edirTIC31_main_courante/tree/master/pictures))
 
 Idéalement, la branche _master_ correspond à des _commit_ stable et propre. C'est pourquoi d'autres branches seront ajoutées prochainement
 
