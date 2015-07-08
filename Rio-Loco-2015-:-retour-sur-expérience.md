@@ -10,7 +10,7 @@ Le dispositif se concentre sur **un PC situé derrière la scène Pont-Neuf** (a
 * le **Poste de Secours Avancé Cours Dillon** (PSACD), situé dans l'axe de circulation principale du Rio Loco (au niveau des tentes de ventes)
 * le **Poste de Secours Avancé Village** (PSAV), situé juste derrière la scène Village
 
-![rio_loco_2015_dispositif](https://raw.githubusercontent.com/edirTIC31/edirTIC31_main_courante/master/pictures/rio_loco_2015/rio_loco_2015_dispositif.png)
+![rio_loco_2015_dispositif](https://github.com/edirTIC31/edirTIC31_main_courante/blob/master/pictures/rio_loco_2015/rio_loco_2015_dispositif.png)
 
 Au plus fort de l’événement, 2 binômes pour chaque PSA (détachement "Sierra") parcourent le secteur qui leur est attribué. 
 
