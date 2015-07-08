@@ -23,7 +23,7 @@ Le formulaire est en cours de relecture et est disponible à cette adresse : [ht
 
 Travaux en cours : 
 
-1. création d'un formulaire de recueil de besoins via Google Forms ([voir tickets en cours](https://github.com/GKMN/edirTIC/issues/3))
+1. création d'un formulaire de recueil de besoins via Google Forms
 2. lancer la campagne de recueil de besoins
 3. analyser les résultats
 4. commencer à bosser sur les solutions techniques (langage/architecture/features)
