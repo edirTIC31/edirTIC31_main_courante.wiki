@@ -18,7 +18,7 @@ Au plus fort de l’événement, 2 binômes pour chaque PSA (détachement "Sierr
 
 ### 2 - Organisation du PC 
 Au sein du PC se trouvent deux radio "principales", qui appartiennent à deux réseaux distincts : 
-* le réseau dit **réseau relayé** : ce réseau est relayé depuis les infrastructures relais radio (ici celle située sur les toits du CHU Rangueil) et est utilisé à la fois pour communiquer avec les Capelles pour la départ des équipes et des VPS
+* le réseau dit **réseau relayé** : ce réseau est relayé depuis les infrastructures relais radio et est utilisé à la fois pour communiquer avec les Capelles pour la départ des équipes et des VPS
 * le réseau dit **réseau tactique** : ce réseau est le réseau propre au dispositif. C'est la fréquence "commune" entre tout les bénévoles présents sur le dispositif, pour annoncer la prise en charge d'une victime, l'ouverture d'un PSA, la fermeture d'un PSA, un "check" effectif, ...
 
 De manière générale, chaque PSA ou binôme en déplacement communique seulement avec le PC et demande l'autorisation au PC pour une communication directe entre deux PSA (ou autres) s'il y a en besoin. Le PC est également en lien directe avec la sécurité sur le site pour - par exemple - demander le déploiement du médecin sur un PSA.
